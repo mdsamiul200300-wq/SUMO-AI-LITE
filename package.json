@@ -1,0 +1,11 @@
+{
+  "name": "sumo-ai",
+  "version": "2.0.0",
+  "description": "SUMO AI - real market-data analysis, candlestick patterns and AI signals (backend + web app)",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js", "test": "node --test test/engine.test.js" },
+  "license": "UNLICENSED",
+  "private": true
+}
